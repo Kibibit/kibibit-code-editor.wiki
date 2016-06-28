@@ -4,7 +4,7 @@ Before setting up the enviroment on your local machine, you need the following t
 - **git**: `sudo apt-get install git`
 - **node.js**:
 
->```
+>```Bash
 sudo apt-get install nodejs npm
 # [Ubuntu] Create a symbolic link for "node" as many Node.js tools use this name to execute.
 sudo ln -s /usr/bin/nodejs /usr/bin/node
@@ -12,7 +12,7 @@ sudo ln -s /usr/bin/nodejs /usr/bin/node
 
 - *install important node packages globally*
 
->```
+>```Bash
 sudo npm install -g bower gulp node-inspector ungit
 ```
 *bower -* our package manager for the FrontEnd dependencies.
